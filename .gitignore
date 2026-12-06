@@ -1,0 +1,8 @@
+# Ignore everything by default, then allow only the code.
+# A whitelist keeps the course image sets and the flowchart out for good.
+*
+!.gitignore
+!README.md
+!code/
+code/*
+!code/daynight.py
